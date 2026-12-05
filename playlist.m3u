@@ -1,0 +1,25 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="MovieSphere" group-title="Movies",MovieSphere
+https://amg00353-lionsgatestudio-moviesphere-xumo-zh5u0.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MoviesAction" group-title="Movies",Movies Action
+https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MoviesThriller" group-title="Movies",Movies Thriller
+https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NationalGeographic" group-title="Documentary",National Geographic (English) — 1080p / 30fps
+http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8
+
+#EXTINF:-1 tvg-id="NickJr" group-title="Kids",Nick Jr. / Nickelodeon Junior — up to 720p
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="StarMoviesHD" group-title="Movies",STAR MOVIES HD
+https://p4kp.rjmbts.workers.dev/349.m3u8
+
+#EXTINF:-1 tvg-id="StarMoviesSelectHD" group-title="Movies",STAR MOVIES SELECT HD
+https://p4kp.rjmbts.workers.dev/353.m3u8
+
+#EXTINF:-1 tvg-id="SonyPixHD" group-title="Movies",SONY PIX HD
+https://p4kp.rjmbts.workers.dev/22124.m3u8
